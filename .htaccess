@@ -1,0 +1,13 @@
+ErrorDocument 404 /404.php
+
+# Prevent direct access to sensitive folders
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+</IfModule>
+
+# Deny access to .env and config internals via browser
+<FilesMatch "^\.env">
+    Require all denied
+</FilesMatch>
+
+Options -Indexes

@@ -1,0 +1,4 @@
+config/.env
+uploads/logo/*
+!uploads/logo/.gitkeep
+.DS_Store
